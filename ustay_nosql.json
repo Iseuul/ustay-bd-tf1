@@ -1,0 +1,940 @@
+{
+  "modelName": "New Model",
+  "collections": [
+    {
+      "collectionName": "publicaciones",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "id_habitacion_sql",
+          "isActivated": true,
+          "type": "numeric",
+          "bsonType": "int",
+          "minimum": 1,
+          "GUID": "ec0bdd46-4947-4f96-9831-870fa09b47c3",
+          "required": true,
+          "childRelationships": [
+            "d26ecc5b-4922-4962-b311-9e8925f6255c"
+          ]
+        },
+        {
+          "code": "",
+          "name": "distrito",
+          "isActivated": true,
+          "type": "string",
+          "bsonType": "string",
+          "GUID": "36aaac6e-5e1d-4861-af22-3206f216fada",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "universidad_cercana",
+          "isActivated": true,
+          "type": "string",
+          "bsonType": "string",
+          "GUID": "69927133-a81a-49aa-9d17-4b202377fab7",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "precio_mensual",
+          "isActivated": true,
+          "type": "numeric",
+          "bsonType": "number",
+          "minimum": 100,
+          "GUID": "c5250c0e-ab45-46b4-84f7-9016400cc6b6",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "bano_propio",
+          "isActivated": true,
+          "type": "boolean",
+          "bsonType": "bool",
+          "GUID": "3ccdfb74-883c-4172-b356-2bafcc106d14",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "estado",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "Disponible",
+            "Ocupada",
+            "Inactiva"
+          ],
+          "GUID": "99c044c3-73ef-45e1-9eb1-b2fcbdd15249",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "calificacion_promedio",
+          "isActivated": true,
+          "type": "numeric",
+          "bsonType": "number",
+          "minimum": 0,
+          "maximum": 5,
+          "GUID": "8af2037b-4fbb-49c4-8ae6-79fac811338f",
+          "required": false
+        },
+        {
+          "code": "",
+          "name": "propietario",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "nombre",
+              "isActivated": true,
+              "type": "string",
+              "bsonType": "string",
+              "GUID": "3bbef117-311d-4394-9106-30f2fbfd367e",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "verificado",
+              "isActivated": true,
+              "type": "boolean",
+              "bsonType": "bool",
+              "GUID": "2eafa231-a2ac-4ef6-a9da-77776a9c979e",
+              "required": true
+            }
+          ],
+          "additionalProperties": true,
+          "bsonType": "object",
+          "GUID": "395cd832-17ba-4193-b270-4bd8e50fd0bd",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "reglas",
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "code": "",
+              "name": "visitas",
+              "isActivated": true,
+              "type": "boolean",
+              "bsonType": "bool",
+              "GUID": "82fcff9d-4be9-4246-aa84-65b7b0279417",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "mascotas",
+              "isActivated": true,
+              "type": "boolean",
+              "bsonType": "bool",
+              "GUID": "4bdf7fdf-d706-4a2f-a2be-1f69d52100e0",
+              "required": true
+            },
+            {
+              "code": "",
+              "name": "hora_limite",
+              "isActivated": true,
+              "type": "multiple",
+              "multipleTypes": [
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "string",
+                  "GUID": "7bd0ee0d-3576-4f9f-86bb-ae23769b58c3"
+                },
+                {
+                  "hackoladeMeta": {},
+                  "isActivated": true,
+                  "type": "null",
+                  "GUID": "c77a8c13-70f5-4ebc-a357-21b9ff8fa988"
+                }
+              ],
+              "GUID": "2f52285e-f5d8-485b-ab66-00b04ec3e87b",
+              "required": false
+            }
+          ],
+          "additionalProperties": true,
+          "bsonType": "object",
+          "GUID": "d1916fd0-8df4-4213-8db4-12baac7f9b28",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "servicios",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "nombre",
+                  "isActivated": true,
+                  "type": "string",
+                  "bsonType": "string",
+                  "GUID": "f7cbd404-5f6c-48cb-bbe6-3d7fc214cb9d",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "incluido",
+                  "isActivated": true,
+                  "type": "boolean",
+                  "bsonType": "bool",
+                  "GUID": "fa1b9877-5797-4a17-902d-a9e07025a734",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "costo_extra",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "bsonType": "number",
+                  "minimum": 0,
+                  "GUID": "7619dbb7-391e-4da3-975b-ad0e75c8c77a",
+                  "required": false
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "7244ad87-94d6-47b5-b706-3e0e4e6a380d",
+              "arrayItem": true,
+              "bsonType": "object"
+            }
+          ],
+          "additionalItems": true,
+          "bsonType": "array",
+          "minItems": 1,
+          "GUID": "c5aa698b-b1fc-470d-95d0-455d2a1d33e0",
+          "required": true
+        },
+        {
+          "code": "",
+          "name": "ultimas_resenias",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "autor",
+                  "isActivated": true,
+                  "type": "string",
+                  "bsonType": "string",
+                  "GUID": "e6baa8bc-154a-43fa-a7ea-3ce23690dcec",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "calificacion",
+                  "isActivated": true,
+                  "type": "numeric",
+                  "bsonType": "int",
+                  "minimum": 1,
+                  "maximum": 5,
+                  "GUID": "e7cef1df-b19d-41f0-8bde-91a741dcf034",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "comentario",
+                  "isActivated": true,
+                  "type": "string",
+                  "bsonType": "string",
+                  "GUID": "0465e566-d031-4fe0-bca8-2d477bc5661b",
+                  "required": true
+                }
+              ],
+              "additionalProperties": true,
+              "GUID": "2ec50371-0060-4ffb-a5bf-74dfc3ca0b10",
+              "arrayItem": true,
+              "bsonType": "object"
+            }
+          ],
+          "additionalItems": true,
+          "bsonType": "array",
+          "maxItems": 3,
+          "GUID": "73454c62-6cba-469e-b76e-ebca7e7bdb4b",
+          "required": false
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "15845610-ff93-4af4-abe4-9be2f562cf47",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Strict",
+      "validationAction": "Error",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+      "$schema": "http://json-schema.org/draft-04/schema#",
+      "bsonType": "object",
+      "bucketId": "204bfc35-ffbb-49ef-bef3-c59c5377099c",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      },
+      "indexes": [
+        {
+          "GUID": "1e2b2935-9e60-4326-9774-4f76420133c7",
+          "name": "idx_habitacion_sql_unique",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "ec0bdd46-4947-4f96-9831-870fa09b47c3",
+              "type": "ascending"
+            }
+          ],
+          "unique": true,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        },
+        {
+          "GUID": "8622fa22-1225-411f-a20b-a71168066a45",
+          "name": "idx_distrito_precio_estado",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "36aaac6e-5e1d-4861-af22-3206f216fada",
+              "type": "ascending"
+            },
+            {
+              "keyId": "c5250c0e-ab45-46b4-84f7-9016400cc6b6",
+              "type": "ascending"
+            },
+            {
+              "keyId": "99c044c3-73ef-45e1-9eb1-b2fcbdd15249",
+              "type": "ascending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    },
+    {
+      "collectionName": "resenias",
+      "type": "object",
+      "properties": [
+        {
+          "code": "",
+          "name": "id_contrato_sql",
+          "isActivated": true,
+          "type": "numeric",
+          "bsonType": "int",
+          "minimum": 1,
+          "GUID": "3c169054-64a8-4e0a-bf43-b2ef9643f526",
+          "required": true,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "id_habitacion_sql",
+          "isActivated": true,
+          "type": "numeric",
+          "bsonType": "int",
+          "minimum": 1,
+          "GUID": "e0de0994-e8af-4cb3-85a1-0baa31fec34c",
+          "required": true,
+          "foreignCollection": "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+          "error": {},
+          "foreignField": [
+            "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+            "ec0bdd46-4947-4f96-9831-870fa09b47c3"
+          ],
+          "relationshipType": "Foreign Key",
+          "parentRelationship": "d26ecc5b-4922-4962-b311-9e8925f6255c"
+        },
+        {
+          "code": "",
+          "name": "tipo_resenia",
+          "isActivated": true,
+          "type": "string",
+          "enum": [
+            "Sobre la habitación",
+            "Sobre el propietario",
+            "Sobre el estudiante"
+          ],
+          "GUID": "9dcc2210-b8c2-4177-ac3d-d43053ab887e",
+          "required": true,
+          "hackoladeMeta": {},
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "autor",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "name": "nombre",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "cba1703c-2766-419b-b31f-c28fbc29dfe6",
+              "required": true,
+              "error": {}
+            },
+            {
+              "name": "rol",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "a189fc35-0a4b-4616-af6d-c83277c1e916",
+              "required": true,
+              "enum": [
+                "estudiante",
+                "propietario"
+              ],
+              "error": {
+                "enum": false,
+                "enums": [
+                  false,
+                  false
+                ],
+                "name": false,
+                "code": false
+              }
+            },
+            {
+              "name": "universidad",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "5bf4bfe3-7492-4112-a515-15e1abb38162",
+              "error": {}
+            }
+          ],
+          "additionalProperties": false,
+          "error": {},
+          "code": "",
+          "required": true,
+          "GUID": "0d47ec6e-6395-4f15-8e61-3a4167574a93"
+        },
+        {
+          "code": "",
+          "name": "calificacion",
+          "isActivated": true,
+          "type": "numeric",
+          "bsonType": "int",
+          "minimum": 1,
+          "maximum": 5,
+          "GUID": "c87c7f2d-a031-4979-9c77-226af3d70bc2",
+          "required": true,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "comentario",
+          "isActivated": true,
+          "type": "string",
+          "bsonType": "string",
+          "minLength": 5,
+          "GUID": "ca3d15d0-0336-49bc-ad13-a00a7e4f3840",
+          "required": true,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "etiquetas",
+          "isActivated": true,
+          "type": "array",
+          "properties": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "9e48c3cc-704d-430c-9c0d-a3d5be7f6f2f",
+              "arrayItem": true,
+              "bsonType": "string"
+            }
+          ],
+          "additionalItems": true,
+          "bsonType": "array",
+          "GUID": "a7a386c0-3bb6-4b96-9195-f26c6f730ca2",
+          "required": false,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "respuesta",
+          "isActivated": true,
+          "type": "multiple",
+          "multipleTypes": [
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "document",
+              "additionalProperties": true,
+              "GUID": "769d66b6-a9b6-466b-971a-f8432f05b1a5"
+            },
+            {
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "null",
+              "GUID": "71d3bbb7-1fcd-4add-b719-c8ff62a225af"
+            }
+          ],
+          "GUID": "8bd3b628-3cf1-4c7b-bab0-f3c7a1e94b11",
+          "properties": [
+            {
+              "name": "properties",
+              "properties": [
+                {
+                  "code": "",
+                  "name": "mensaje",
+                  "isActivated": true,
+                  "type": "string",
+                  "bsonType": "string",
+                  "GUID": "b40e5696-0e1a-4418-b8a4-c801b8d25ff3",
+                  "required": true
+                },
+                {
+                  "code": "",
+                  "name": "fecha",
+                  "isActivated": true,
+                  "type": "string",
+                  "format": "date-time",
+                  "bsonType": "date",
+                  "GUID": "8c664f70-754c-4807-b8e9-f42485eb0af6",
+                  "required": true
+                }
+              ],
+              "type": "document",
+              "childType": "multipleDocument",
+              "hackoladeMeta": {
+                "disableAppend": true,
+                "disableDelete": true,
+                "disableReference": true
+              },
+              "GUID": "4cfc68b4-3dae-4869-b11e-9fa7337b4d29",
+              "multipleParentType": "document"
+            }
+          ],
+          "required": false,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "code": "",
+          "name": "fecha",
+          "isActivated": true,
+          "type": "string",
+          "format": "date-time",
+          "bsonType": "date",
+          "GUID": "208a29ef-df52-4733-bcc5-0a17fe8da370",
+          "required": true,
+          "error": {
+            "name": false,
+            "code": false
+          }
+        },
+        {
+          "name": "habitacion",
+          "hackoladeMeta": {},
+          "isActivated": true,
+          "type": "document",
+          "properties": [
+            {
+              "name": "distrito",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "a28ea829-537a-4943-9f66-c94aaf555dec",
+              "required": true,
+              "error": {}
+            },
+            {
+              "name": "direccion",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "13951117-8827-496d-83ef-0d87f3c8ce46",
+              "error": {}
+            },
+            {
+              "name": "tipo",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "499a99e9-a4d9-4f9d-8665-f4435be81869",
+              "enum": [
+                "Individual",
+                "Compartida"
+              ],
+              "error": {
+                "enum": false,
+                "enums": [
+                  false,
+                  false
+                ],
+                "name": false,
+                "code": false
+              }
+            },
+            {
+              "name": "propietario",
+              "hackoladeMeta": {},
+              "isActivated": true,
+              "type": "string",
+              "GUID": "936af84e-f62b-4366-99d0-5c370c941012",
+              "required": true,
+              "error": {}
+            }
+          ],
+          "additionalProperties": false,
+          "GUID": "d1a7c3ec-a7f9-4bcc-83c3-0869f911f3c1",
+          "required": true,
+          "error": {}
+        }
+      ],
+      "definitions": {
+        "type": "definitions",
+        "GUID": "aa1cc7b6-65f6-43f4-8b1b-a999fabf1fbc",
+        "properties": []
+      },
+      "isActivated": true,
+      "additionalProperties": true,
+      "validationLevel": "Strict",
+      "validationAction": "Error",
+      "storageEngineName": "WiredTiger",
+      "sharding": {
+        "unique": true,
+        "collation": "null"
+      },
+      "GUID": "ffe7f8b0-36f4-4b54-8a54-b2b775d7f90d",
+      "$schema": "http://json-schema.org/draft-04/schema#",
+      "bsonType": "object",
+      "bucketId": "204bfc35-ffbb-49ef-bef3-c59c5377099c",
+      "indexes": [
+        {
+          "GUID": "32bb6c3f-8f06-4071-868e-af3257f56c29",
+          "name": "idx_habitacion_propietario",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "936af84e-f62b-4366-99d0-5c370c941012",
+              "type": "ascending"
+            }
+          ],
+          "unique": false,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        },
+        {
+          "GUID": "597dcf7f-1764-4699-b052-84001614b4ce",
+          "name": "idx_contrato_tipo_unique",
+          "isActivated": true,
+          "key": [
+            {
+              "keyId": "3c169054-64a8-4e0a-bf43-b2ef9643f526",
+              "type": "ascending"
+            },
+            {
+              "keyId": "9dcc2210-b8c2-4177-ac3d-d43053ab887e",
+              "type": "ascending"
+            }
+          ],
+          "unique": true,
+          "dropDups": false,
+          "sparse": false,
+          "expireAfterSeconds": "",
+          "background": false,
+          "weights": "",
+          "min": -180,
+          "max": 180,
+          "bits": 26,
+          "language_override": "language",
+          "storageEngineName": "WiredTiger",
+          "collation": {}
+        }
+      ],
+      "error": {}
+    }
+  ],
+  "buckets": [
+    {
+      "name": "ustay_nosql",
+      "type": "bucket",
+      "collectionIds": [
+        "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+        "ffe7f8b0-36f4-4b54-8a54-b2b775d7f90d"
+      ],
+      "backgroundColor": {
+        "r": 129,
+        "g": 212,
+        "b": 250,
+        "a": 1
+      },
+      "show": true,
+      "isActivated": true,
+      "GUID": "204bfc35-ffbb-49ef-bef3-c59c5377099c",
+      "hackoladeMeta": {
+        "validationErrors": {}
+      }
+    }
+  ],
+  "views": [],
+  "relationships": [
+    {
+      "name": "fk_publicaciones.id_habitacion_sql_to_resenias.id_habitacion_sql",
+      "relationshipType": "Foreign Key",
+      "parentField": [
+        [
+          "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+          "ec0bdd46-4947-4f96-9831-870fa09b47c3"
+        ]
+      ],
+      "parentCardinality": "1",
+      "childField": [
+        [
+          "ffe7f8b0-36f4-4b54-8a54-b2b775d7f90d",
+          "e0de0994-e8af-4cb3-85a1-0baa31fec34c"
+        ]
+      ],
+      "isActivated": true,
+      "childCardinality": "1..n",
+      "GUID": "d26ecc5b-4922-4962-b311-9e8925f6255c",
+      "parentCollection": "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+      "childCollection": "ffe7f8b0-36f4-4b54-8a54-b2b775d7f90d",
+      "hackoladeStyles": {
+        "GUID": "95f880ef-4137-44a4-9b85-6b4ec3376be3",
+        "autoPositioning": true,
+        "type": "Orthogonal",
+        "thickness": 2,
+        "color": "#79c4ff",
+        "dataType": "",
+        "shape": [
+          {
+            "x": 1652.8029739776953,
+            "y": 1283.9107806691447
+          },
+          {
+            "x": 1701.3203221809172,
+            "y": 1283.9107806691447
+          },
+          {
+            "x": 1701.3203221809172,
+            "y": 1284.007434944238
+          },
+          {
+            "x": 1749.8376703841393,
+            "y": 1284.007434944238
+          }
+        ],
+        "sides": [
+          "right",
+          "left"
+        ]
+      }
+    }
+  ],
+  "users": [],
+  "diagramViews": [],
+  "idToNameHashTable": {
+    "204bfc35-ffbb-49ef-bef3-c59c5377099c": "ustay_nosql",
+    "ec0bdd46-4947-4f96-9831-870fa09b47c3": "id_habitacion_sql",
+    "36aaac6e-5e1d-4861-af22-3206f216fada": "distrito",
+    "69927133-a81a-49aa-9d17-4b202377fab7": "universidad_cercana",
+    "c5250c0e-ab45-46b4-84f7-9016400cc6b6": "precio_mensual",
+    "3ccdfb74-883c-4172-b356-2bafcc106d14": "bano_propio",
+    "99c044c3-73ef-45e1-9eb1-b2fcbdd15249": "estado",
+    "8af2037b-4fbb-49c4-8ae6-79fac811338f": "calificacion_promedio",
+    "395cd832-17ba-4193-b270-4bd8e50fd0bd": "propietario",
+    "3bbef117-311d-4394-9106-30f2fbfd367e": "nombre",
+    "2eafa231-a2ac-4ef6-a9da-77776a9c979e": "verificado",
+    "d1916fd0-8df4-4213-8db4-12baac7f9b28": "reglas",
+    "82fcff9d-4be9-4246-aa84-65b7b0279417": "visitas",
+    "4bdf7fdf-d706-4a2f-a2be-1f69d52100e0": "mascotas",
+    "2f52285e-f5d8-485b-ab66-00b04ec3e87b": "hora_limite",
+    "c5aa698b-b1fc-470d-95d0-455d2a1d33e0": "servicios",
+    "f7cbd404-5f6c-48cb-bbe6-3d7fc214cb9d": "nombre",
+    "fa1b9877-5797-4a17-902d-a9e07025a734": "incluido",
+    "7619dbb7-391e-4da3-975b-ad0e75c8c77a": "costo_extra",
+    "73454c62-6cba-469e-b76e-ebca7e7bdb4b": "ultimas_resenias",
+    "e6baa8bc-154a-43fa-a7ea-3ce23690dcec": "autor",
+    "e7cef1df-b19d-41f0-8bde-91a741dcf034": "calificacion",
+    "0465e566-d031-4fe0-bca8-2d477bc5661b": "comentario",
+    "8dad09aa-083c-4ced-b865-48bb6ce6084a": "publicaciones",
+    "3c169054-64a8-4e0a-bf43-b2ef9643f526": "id_contrato_sql",
+    "e0de0994-e8af-4cb3-85a1-0baa31fec34c": "id_habitacion_sql",
+    "0d47ec6e-6395-4f15-8e61-3a4167574a93": "autor",
+    "c87c7f2d-a031-4979-9c77-226af3d70bc2": "calificacion",
+    "ca3d15d0-0336-49bc-ad13-a00a7e4f3840": "comentario",
+    "a7a386c0-3bb6-4b96-9195-f26c6f730ca2": "etiquetas",
+    "8bd3b628-3cf1-4c7b-bab0-f3c7a1e94b11": "respuesta",
+    "4cfc68b4-3dae-4869-b11e-9fa7337b4d29": "properties",
+    "b40e5696-0e1a-4418-b8a4-c801b8d25ff3": "mensaje",
+    "8c664f70-754c-4807-b8e9-f42485eb0af6": "fecha",
+    "208a29ef-df52-4733-bcc5-0a17fe8da370": "fecha",
+    "ffe7f8b0-36f4-4b54-8a54-b2b775d7f90d": "resenias",
+    "d26ecc5b-4922-4962-b311-9e8925f6255c": "fk_publicaciones.id_habitacion_sql_to_resenias.id_habitacion_sql",
+    "9dcc2210-b8c2-4177-ac3d-d43053ab887e": "tipo_resenia",
+    "cba1703c-2766-419b-b31f-c28fbc29dfe6": "nombre",
+    "a189fc35-0a4b-4616-af6d-c83277c1e916": "rol",
+    "5bf4bfe3-7492-4112-a515-15e1abb38162": "universidad",
+    "d1a7c3ec-a7f9-4bcc-83c3-0869f911f3c1": "habitacion",
+    "a28ea829-537a-4943-9f66-c94aaf555dec": "distrito",
+    "13951117-8827-496d-83ef-0d87f3c8ce46": "direccion",
+    "499a99e9-a4d9-4f9d-8665-f4435be81869": "tipo",
+    "936af84e-f62b-4366-99d0-5c370c941012": "propietario"
+  },
+  "definitions": {
+    "type": "definitions",
+    "properties": [],
+    "GUID": "f5771c2f-6586-4cd5-bffe-c545a1175cc1"
+  },
+  "polyglotDefinitions": {
+    "type": "polyglotDefinitions",
+    "properties": [],
+    "GUID": "4ab8c2a2-68bd-4516-93f5-4a49838ede1b"
+  },
+  "externalDefinitions": {
+    "type": "externalDefinitions",
+    "properties": [],
+    "GUID": "a6fc69a2-bb71-44d3-84d7-edf33b338412"
+  },
+  "sources": [],
+  "decorativeSymbols": [],
+  "businessGlossaries": [],
+  "businessGlossaryTerms": [],
+  "dbVersion": "v8.x",
+  "dbVendor": "MongoDB",
+  "appTarget": "MONGODB",
+  "creationTS": "2026-11-29T18:56:10.474Z",
+  "GUID": "5b4a8ce2-f20a-4703-8e76-73c42b995e41",
+  "isLineageEnabled": false,
+  "lastModifTS": "2026-11-29T21:25:05.924Z",
+  "persistenceSchemaVersion": "9",
+  "isCreatedByPlugin": true,
+  "pluginInformation": {
+    "pluginEngineVersion": "1.0.0"
+  },
+  "applicationInformation": {
+    "version": "9.0.2"
+  },
+  "settings": {
+    "centralPane": {
+      "dbLevel": {
+        "erd": [
+          {
+            "GUID": "8dad09aa-083c-4ced-b865-48bb6ce6084a",
+            "x": 1749.8376703841393,
+            "y": 1050.007434944238,
+            "width": 309,
+            "height": 468,
+            "color": {}
+          },
+          {
+            "GUID": "ffe7f8b0-36f4-4b54-8a54-b2b775d7f90d",
+            "x": 1300.8029739776953,
+            "y": 1078.9107806691447,
+            "width": 352,
+            "height": 410,
+            "color": {}
+          }
+        ],
+        "erdDefinitions": {
+          "erd": [],
+          "rootPath": [],
+          "entities": [],
+          "decorativeSymbols": []
+        },
+        "buckets": [
+          {
+            "x": 1236.8029739776953,
+            "y": 986.007434944238,
+            "GUID": "204bfc35-ffbb-49ef-bef3-c59c5377099c"
+          }
+        ],
+        "collapsedNodes": [],
+        "activeRelationship": "",
+        "activeRelationshipFields": {
+          "childField": [],
+          "parentField": []
+        },
+        "selectedCollections": [],
+        "displayColorPicker": false,
+        "graphView": {
+          "erd": [],
+          "buckets": [],
+          "decorativeSymbols": [],
+          "forceLayout": true,
+          "defaultLinkLength": 300,
+          "options": []
+        },
+        "diagramViews": [],
+        "decorativeSymbols": [],
+        "nestedCollectionsLayout": "horizontal",
+        "options": [],
+        "relationshipUpdateDisabled": false
+      },
+      "collectionLevel": {},
+      "changed": false
+    },
+    "dtDiagram": {
+      "collapsedNodes": [],
+      "shouldDistributeCollections": false
+    }
+  }
+}
