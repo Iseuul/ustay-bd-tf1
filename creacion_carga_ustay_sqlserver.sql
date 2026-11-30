@@ -324,7 +324,7 @@ INSERT INTO dbo.tipo_resenia (nombre) VALUES
     ('Sobre el estudiante');   -- 3
 GO
 
--- 3.2 Distritos (exactos de MongoDB + La Molina para oferta adicional)
+-- 3.2 Distritos
 INSERT INTO dbo.distrito (nombre) VALUES
     ('San Miguel'),         -- 1
     ('Santiago de Surco'),  -- 2
@@ -332,7 +332,7 @@ INSERT INTO dbo.distrito (nombre) VALUES
     ('La Molina');          -- 4
 GO
 
--- 3.3 Universidades (nombres exactos de MongoDB)
+-- 3.3 Universidades 
 INSERT INTO dbo.universidad (nombre, id_distrito) VALUES
     ('UPC - Campus San Miguel', 1), -- 1
     ('UPC - Campus Monterrico', 2), -- 2
@@ -341,7 +341,7 @@ INSERT INTO dbo.universidad (nombre, id_distrito) VALUES
     ('UNMSM',                   3); -- 5
 GO
 
--- 3.4 Estudiantes (incluye los 3 autores de MongoDB + 3 estudiantes adicionales)
+-- 3.4 Estudiantes 
 INSERT INTO dbo.estudiante (dni, nombres, apellidos, correo, telefono, fecha_registro, id_universidad) VALUES
     ('74125891', 'Diego',     'Fernández Silva', 'a20241101@pucp.edu.pe',     '987654321', '2026-02-10 09:15:00', 3), -- 1 (PUCP)
     ('75236982', 'Valeria',   'Mendoza Cruz',    'u20251a202@upc.edu.pe',     '986543210', '2026-02-14 11:30:00', 2), -- 2 (UPC Monterrico)
@@ -351,7 +351,7 @@ INSERT INTO dbo.estudiante (dni, nombres, apellidos, correo, telefono, fecha_reg
     ('73670426', 'Mateo',     'Paredes Huamán',  'mparedes@unmsm.edu.pe',     '982109876', '2026-08-01 18:10:00', 5); -- 6 (UNMSM)
 GO
 
--- 3.5 Propietarios (exactos de MongoDB + 1 propietario aún sin verificar)
+-- 3.5 Propietarios
 INSERT INTO dbo.propietario (dni, nombres, apellidos, correo, telefono, fecha_registro, verificado) VALUES
     ('41234561', 'Luznibia', 'Sotelo Armas',    'luznibia.sotelo@gmail.com',  '991122334', '2026-01-15 10:00:00', 1), -- 1
     ('42345672', 'Oscar',    'Aburto Paredes',  'oscar.aburto@hotmail.com',   '992233445', '2026-01-18 11:20:00', 1), -- 2
@@ -378,7 +378,7 @@ INSERT INTO dbo.habitacion (id_propiedad, id_tipo_habitacion, bano_propio, area_
     (4, 1, 1, 14.00, 700.00, 3); -- 7: La Molina, Individual, baño propio, Inactiva    (sin contrato)
 GO
 
--- 3.8 Servicios (nombres exactos de MongoDB)
+-- 3.8 Servicios
 INSERT INTO dbo.servicio (nombre) VALUES
     ('Wi-Fi'),      -- 1
     ('Agua'),       -- 2
@@ -449,14 +449,14 @@ INSERT INTO dbo.pago (id_contrato, fecha_pago, monto, id_metodo_pago, id_estado_
     (4, '2026-10-16 19:40:00', 520.00, 2, 1); -- Pendiente
 GO
 
--- 3.13 Reseñas (las 4 exactas de MongoDB + 3 reseñas 'Sobre el estudiante' en contratos finalizados)
+-- 3.13 Reseñas 
 INSERT INTO dbo.resenia (id_contrato, id_tipo_resenia, calificacion, comentario, fecha) VALUES
-    -- Sincronizadas exactamente con MongoDB (resenias)
+  
     (3, 1, 5, 'Habitación muy limpia, iluminada y a pocos minutos caminando de la universidad.', '2026-08-04 10:30:00'),
     (3, 2, 5, 'Propietaria muy respetuosa y siempre entregó comprobantes puntualmente.',         '2026-08-04 10:35:00'),
     (2, 1, 3, 'Buena ubicación pero el Wi-Fi se desconectaba en horario nocturno.',             '2026-09-20 18:15:00'),
     (1, 1, 2, 'Las reglas de horario eran más estrictas de lo indicado en el anuncio.',         '2026-10-10 16:00:00'),
-    -- Evaluaciones de propietarios sobre los inquilinos (RF-16, contratos finalizados)
+    
     (3, 3, 5, 'Diego fue un inquilino ejemplar, pagó siempre puntual y cuidó la habitación.',   '2026-08-05 14:05:00'),
     (2, 3, 4, 'Valeria cumplió con sus pagos y normas de convivencia sin inconvenientes.',      '2026-09-21 10:00:00'),
     (1, 3, 3, 'Camila tuvo un pago rechazado antes de regularizar y desacuerdos de horario.',   '2026-10-11 09:30:00');
