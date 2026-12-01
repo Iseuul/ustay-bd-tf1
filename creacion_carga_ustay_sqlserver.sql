@@ -449,6 +449,18 @@ INSERT INTO dbo.pago (id_contrato, fecha_pago, monto, id_metodo_pago, id_estado_
     (4, '2026-10-16 19:40:00', 520.00, 2, 1); -- Pendiente
 GO
 
+-- Tabla auxiliar para el trigger histórico de precios (B1)
+CREATE TABLE dbo.historial_precio_habitacion (
+    id_historial    INT IDENTITY(1,1) NOT NULL,
+    id_habitacion   INT               NOT NULL,
+    precio_anterior DECIMAL(8,2)      NOT NULL,
+    precio_nuevo    DECIMAL(8,2)      NOT NULL,
+    fecha_cambio    DATETIME2(0)      NOT NULL CONSTRAINT df_historial_fecha DEFAULT SYSDATETIME(),
+    CONSTRAINT pk_historial_precio     PRIMARY KEY (id_historial),
+    CONSTRAINT fk_historial_habitacion FOREIGN KEY (id_habitacion) REFERENCES dbo.habitacion (id_habitacion)
+);
+GO
+    
 -- 3.13 Reseñas 
 INSERT INTO dbo.resenia (id_contrato, id_tipo_resenia, calificacion, comentario, fecha) VALUES
   
